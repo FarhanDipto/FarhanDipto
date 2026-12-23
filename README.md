@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3200&pause=1100&color=C9B8FF&center=true&vCenter=true&width=760&height=36&lines=AI+Engineer+%40+Gakk+Media+(BD)+Limited;Building+OneAI%2C+a+self-hosted+multi-LLM+hub;Turning+prompts+into+magic;Federated+learning+and+privacy-preserving+AI;OCR+that+reads+Bengali%2C+Arabic%2C+Devanagari%2C+CJK+and+Latin" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3200&pause=1100&color=C9B8FF&center=true&vCenter=true&width=760&height=36&lines=AI+Engineer+%40+Gakk+Media+(BD)+Limited;Building+OneAI%2C+a+self-hosted+multi-LLM+hub;Python%2C+FastAPI+and+a+lot+of+LLMs;Federated+learning+and+privacy-preserving+AI;OCR+that+reads+Bengali%2C+Arabic%2C+Devanagari%2C+CJK+and+Latin" alt="Typing SVG"/>
 </p>
 
 <br/>
@@ -23,11 +23,11 @@
 
 <img align="right" width="464" src="assets/profile-card.svg" alt="profile.json: role AI Engineer, team Gakk Media (BD) Limited, base Dhaka, degree CSE at AUST, previously federated learning at AISIP Lab, builds OneAI, deckforge and xlsx_gen"/>
 
-AI Engineer at **Gakk Media (BD) Limited** in Dhaka. Building **OneAI**, a self-hosted multi-LLM platform that puts GPT, Claude, Gemini, Grok, DeepSeek and open-source models behind one API, at a fraction of the cost of paying for each one separately.
+AI Engineer at **Gakk Media (BD) Limited** in Dhaka, working mostly in **Python**. I'm building **OneAI**, a self-hosted platform that puts GPT, Claude, Gemini, Grok, DeepSeek and open-source models behind one API.
 
-Before that, I was making AI system, ML models, federated learning and edge-fog-cloud systems at **AISIP Lab**, with a detour building OTT streaming backends. CSE graduate of **Ahsanullah University of Science & Technology**.
+Before that, I spent nearly two years at **AISIP Lab** on MLOps, data pipelines, federated learning and edge-fog-cloud systems. I started out in full-stack, building the backend for an OTT streaming platform. CSE graduate of **Ahsanullah University of Science & Technology**.
 
-I mostly write systems that turn a sentence into something real: a slide deck, a spreadsheet, a document, a retrieved answer! Then I spend an unreasonable amount of time making sure the output doesn't quietly lie to the renderer.
+I mostly write systems that turn a sentence into something real: a slide deck, a spreadsheet, a website, a voice, a retrieved answer. Then I spend an unreasonable amount of time making sure the output doesn't quietly lie to the renderer.
 
 <br clear="right"/>
 
@@ -44,7 +44,7 @@ I mostly write systems that turn a sentence into something real: a slide deck, a
 
 ### 🧠 OneAI &nbsp;<sup><code>ai-hub-api</code></sup>
 
-Bangladesh's first self-hosted multi-LLM hub. Search-augmented chat over SSE, tiered scraping, and a Redis-backed context system that auto-summarizes at 65% of the token budget before hard-truncating at 88%.
+A self-hosted multi-LLM hub. Search-augmented chat over SSE, tiered scraping, and a Redis-backed context system that auto-summarizes at 65% of the token budget before hard-truncating at 88%.
 
 <img src="https://img.shields.io/badge/Redis-0B0E23?style=flat-square&logo=redis&logoColor=4DD0E1" alt="Redis"/> <img src="https://img.shields.io/badge/SSE-0B0E23?style=flat-square" alt="SSE"/> <img src="https://img.shields.io/badge/Multi--LLM%20routing-0B0E23?style=flat-square" alt="Multi-LLM routing"/>
 
@@ -56,6 +56,26 @@ Bangladesh's first self-hosted multi-LLM hub. Search-augmented chat over SSE, ti
 A production-grade AI search and scraping service built on SearXNG, rotating proxy pools, and tiered extraction (Trafilatura + Crawl4AI). Decoupled into its own vertical-slice service with Postgres-backed caching and isolated browser workers.
 
 <img src="https://img.shields.io/badge/SearXNG-0B0E23?style=flat-square&logo=searxng&logoColor=4DD0E1" alt="SearXNG"/> <img src="https://img.shields.io/badge/Postgres-0B0E23?style=flat-square&logo=postgresql&logoColor=4DD0E1" alt="Postgres"/> <img src="https://img.shields.io/badge/Crawl4AI-0B0E23?style=flat-square" alt="Crawl4AI"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 OneCode
+
+OneAI's AI coding assistant. Describe a website, get the files, download them. Live for OneAI Pro users, with context-aware local coding in progress.
+
+<img src="https://img.shields.io/badge/Code%20generation-0B0E23?style=flat-square" alt="Code generation"/> <img src="https://img.shields.io/badge/Prompt%20to%20website-0B0E23?style=flat-square" alt="Prompt to website"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎙️ Audio Studio
+
+Multi-speaker text-to-speech, transcription with speaker identification, music generation, and consent-based voice cloning, with a model layer that makes switching providers easy.
+
+<img src="https://img.shields.io/badge/ElevenLabs-0B0E23?style=flat-square&logo=elevenlabs&logoColor=4DD0E1" alt="ElevenLabs"/> <img src="https://img.shields.io/badge/FFmpeg-0B0E23?style=flat-square&logo=ffmpeg&logoColor=4DD0E1" alt="FFmpeg"/> <img src="https://img.shields.io/badge/Amazon%20S3-0B0E23?style=flat-square" alt="Amazon S3"/>
 
 </td>
 </tr>
@@ -112,24 +132,12 @@ A news retrieval pipeline built on BGE-M3 embeddings and Qdrant hybrid dense+spa
 
 <table>
 <tr>
-<td align="right" width="190"><b>AI / ML</b></td>
+<td align="right" width="190"><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=python,js,go,java,cpp,php&theme=dark" alt="Python, JavaScript, Go, Java, C++, PHP"/></td>
+</tr>
+<tr>
+<td align="right"><b>AI / ML</b></td>
 <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="PyTorch, TensorFlow, OpenCV"/></td>
-</tr>
-<tr>
-<td align="right"><b>Infrastructure</b></td>
-<td><img src="https://skillicons.dev/icons?i=docker,kubernetes,kafka,nginx,linux&theme=dark" alt="Docker, Kubernetes, Kafka, Nginx, Linux"/></td>
-</tr>
-<tr>
-<td align="right"><b>Data &amp; storage</b></td>
-<td><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,elasticsearch&theme=dark" alt="Postgres, MongoDB, MySQL, Redis, Elasticsearch"/></td>
-</tr>
-<tr>
-<td align="right"><b>Full-stack</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,fastapi&theme=dark" alt="React, Node.js, Express, Flask, FastAPI"/></td>
-</tr>
-<tr>
-<td align="right"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=python,js,java,cpp,php&theme=dark" alt="Python, JavaScript, Java, C++, PHP"/></td>
 </tr>
 <tr>
 <td align="right" valign="top"><b>LLM &amp; agents</b></td>
@@ -148,7 +156,20 @@ A news retrieval pipeline built on BGE-M3 embeddings and Qdrant hybrid dense+spa
 <img src="https://img.shields.io/badge/OpenAI%20API-0B0E23?style=flat-square" alt="OpenAI API"/>
 <img src="https://img.shields.io/badge/Anthropic%20API-0B0E23?style=flat-square&logo=anthropic&logoColor=4DD0E1" alt="Anthropic API"/>
 <img src="https://img.shields.io/badge/Gemini%20API-0B0E23?style=flat-square&logo=googlegemini&logoColor=4DD0E1" alt="Gemini API"/>
+<img src="https://img.shields.io/badge/ElevenLabs%20API-0B0E23?style=flat-square&logo=elevenlabs&logoColor=4DD0E1" alt="ElevenLabs API"/>
 </td>
+</tr>
+<tr>
+<td align="right"><b>Full-stack</b></td>
+<td><img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,react&theme=dark" alt="FastAPI, Flask, Node.js, Express, React"/></td>
+</tr>
+<tr>
+<td align="right"><b>Data &amp; storage</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,elasticsearch&theme=dark" alt="Postgres, MongoDB, MySQL, Redis, Elasticsearch"/></td>
+</tr>
+<tr>
+<td align="right"><b>Infrastructure</b></td>
+<td><img src="https://skillicons.dev/icons?i=docker,kubernetes,kafka,nginx,linux&theme=dark" alt="Docker, Kubernetes, Kafka, Nginx, Linux"/></td>
 </tr>
 </table>
 
